@@ -164,3 +164,5 @@ cython_debug/
 
 # REAL IOP stability notebook default download folder
 case_studies/*/real_iop_data/
+# Case-study data downloads
+case_studies/*/data/
